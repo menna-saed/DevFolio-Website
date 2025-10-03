@@ -1,0 +1,97 @@
+@keyframes type-writer {
+  0% {
+    content: " Developer|";
+  }
+
+  8% {
+    content: "De|";
+  }
+
+
+  /* --------------------- */
+  10% {
+    content: "Des|";
+  }
+
+  15% {
+    content: "Desi|";
+  }
+
+  20% {
+    content: "Desig|";
+  }
+
+  25% {
+    content: "Design|";
+  }
+
+  30% {
+    content: "Designer|";
+  }
+
+  35% {
+    content: "ph|";
+  }
+
+  40% {
+    content: "pho|";
+  }
+
+  45% {
+    content: "photo|";
+  }
+
+  50% {
+    content: "photog|";
+  }
+
+  53% {
+    content: "photogr|";
+  }
+
+  68% {
+    content: "photograph|";
+  }
+
+  70% {
+    content: "photographer|";
+  }
+
+  72% {
+    content: "|";
+  }
+
+  75% {
+    content: "fr|";
+  }
+
+  78% {
+    content: "free|";
+  }
+
+  80% {
+    content: "freela|";
+  }
+
+  84% {
+    content: "freelan|";
+  }
+
+  88% {
+    content: "freelane|";
+  }
+
+  92% {
+    content: "freelance|";
+  }
+
+  96% {
+    content: "freelancer|";
+  }
+
+  100% {
+    content: "|";
+  }
+}
+
+
